@@ -1,0 +1,261 @@
+# TROUBLESHOOTING GUIDE
+
+## Common Issues & Solutions
+
+### Application Issues
+
+#### Problem: Application Won't Start
+**Symptoms:** App crashes on launch, blank screen, error message on startup
+
+**Solutions:**
+1. Clear browser cache and cookies
+2. Try private/incognito mode
+3. Restart browser completely
+4. Update browser to latest version
+5. Try different browser (Chrome, Firefox, Safari)
+6. Check system logs for errors
+
+**If still not working:** Contact support with:
+- Browser type and version
+- Operating system
+- Full error message
+- Steps taken before error
+
+---
+
+#### Problem: Slow Performance / Lag
+**Symptoms:** App is slow to load pages, delays in actions, timeouts
+
+**Root Causes:**
+- Weak WiFi/Internet connection
+- Too many browser tabs open
+- Device storage full
+- Browser cache too large
+- Server under heavy load
+
+**Solutions:**
+1. Check internet speed (need minimum 1 Mbps)
+2. Close other browser tabs
+3. Clear browser cache (5-10 GB)
+4. Restart device
+5. Try at different time of day
+6. Connect to different WiFi network
+
+**Command to clear cache (Chrome):**
+- Settings → Privacy → Clear browsing data
+- Select "All time"
+- Check: Cookies, Cache, Temporary files
+- Click "Clear data"
+
+---
+
+#### Problem: Can't Login / Authentication Failed
+**Symptoms:** Wrong credentials error, login loops, account locked
+
+**Solutions:**
+1. Verify username/email is correct
+2. Reset password via "Forgot Password"
+3. Clear cookies and try again
+4. Check CAPS LOCK is off
+5. Try different browser
+6. Contact Admin to unlock account
+
+**Password Reset Steps:**
+- Click "Forgot Password?"
+- Enter your email
+- Check email for reset link
+- Create new password
+- Login with new password
+
+---
+
+#### Problem: Session Expired / You Got Logged Out
+**Symptoms:** Return to login screen unexpectedly, timeout message
+
+**Reasons:**
+- Inactive for >30 minutes
+- Browser closed/crashed
+- Multiple login attempts
+- Server restart
+
+**Solutions:**
+- Login again - this is normal
+- Avoid inactivity to stay logged in
+- Save work frequently
+- Keep browser window open while working
+
+---
+
+### Data & Sync Issues
+
+#### Problem: Data Not Saving / Lost Changes
+**Symptoms:** Changes don't persist, data reverts after refresh
+
+**Solutions:**
+1. Check internet connection
+2. Look for "Saving..." indicator
+3. Wait for "Saved" confirmation
+4. Check browser console for errors
+5. Try a different browser
+6. Contact support if still failing
+
+**Prevention:**
+- Wait for save confirmation before leaving
+- Don't edit if offline
+- Keep data synced (auto-sync enabled)
+- Save critical work immediately
+
+---
+
+#### Problem: Can't Sync / Data Out of Date
+**Symptoms:** Different data on different devices, out-of-sync warning
+
+**Solutions:**
+1. Refresh page (F5 or Ctrl+R)
+2. Check internet connection
+3. Try again in 5 minutes
+4. Logout and login
+5. Clear cache and cookies
+6. Contact support team
+
+---
+
+### Network & Connectivity
+
+#### Problem: Network Connection Error
+**Symptoms:** "Connection refused", "Network timeout", offline message
+
+**Troubleshooting:**
+1. Check WiFi/Network connection
+   - Restart WiFi router (wait 30 seconds)
+   - Reconnect to network
+   - Check signal strength (at least -70 dBm)
+
+2. Test connection:
+   - Try opening google.com
+   - If that fails, network issue
+   - Restart device completely
+
+3. VPN Issues:
+   - If using VPN, try without it
+   - Some VPNs block access
+   - Contact IT for VPN configuration
+
+4. Firewall Issues:
+   - Check if company firewall blocks app
+   - Contact IT department
+   - May need to whitelist URLs
+
+---
+
+#### Problem: Keeps Disconnecting / Drops Connection
+**Symptoms:** Connection unstable, keeps timing out
+
+**Solutions:**
+1. Move closer to WiFi router
+2. Avoid interference (away from microwaves, etc)
+3. Switch from WiFi to mobile data
+4. Reduce number of connected devices
+5. Update WiFi drivers
+6. Contact network administrator
+
+---
+
+### Device-Specific Issues
+
+#### On Mobile/Tablet
+**Problem:** Touch doesn't work, buttons unresponsive
+
+**Solutions:**
+1. Restart device
+2. Update browser app
+3. Clear browser data
+4. Try landscape mode
+5. Use different browser (Chrome, Safari, Firefox)
+6. Update device OS
+
+---
+
+#### On Desktop/Laptop
+**Problem:** High CPU/Memory usage, fans loud
+
+**Solutions:**
+1. Close other applications
+2. Clear browser cache
+3. Disable browser extensions
+4. Update browser
+5. Restart computer
+6. Check for malware
+
+---
+
+## When to Contact Support
+
+**Contact Support for:**
+- Error codes and messages
+- Unable to login
+- Data not saving (after trying solutions)
+- Persistent performance issues
+- Features not working
+- Crashes or freezes
+
+**Don't Contact Support for:**
+- General questions (use FAQ first)
+- Feature how-to (use help docs)
+- Slow WiFi (contact your ISP)
+- Device issues (contact device manufacturer)
+
+**Support Contact:**
+- Email: support@company.com
+- Phone: 1-800-SUPPORT
+- Hours: 9 AM - 6 PM EST, Monday-Friday
+- Portal: support.company.com
+
+**When Contacting Support, Include:**
+- Device type and OS
+- Browser and version
+- Steps taken before error
+- Screenshots of error
+- Exact error message
+- When issue started
+- How often it occurs
+
+---
+
+## Emergency Access
+
+**If you can't access the app at all:**
+1. Try different device
+2. Try different network
+3. Try different browser
+4. Contact support immediately with:
+   - Type of device
+   - Browser version
+   - Full error message
+   - Screenshot
+5. Support can provide temporary workaround
+
+---
+
+## Tips & Tricks
+
+### Faster Performance
+- Clear browser cache monthly
+- Close unused tabs
+- Disable browser extensions (except essential)
+- Use Ethernet instead of WiFi when possible
+- Keep browser updated
+
+### Avoid Common Mistakes
+- Don't close browser during save
+- Don't logout if changes pending
+- Don't delete cookies mid-session
+- Don't use very old browser versions
+- Don't work offline without sync
+
+### Best Practices
+- Save work frequently
+- Logout when finished
+- Clear cache weekly
+- Update browser monthly
+- Backup important data

@@ -1,0 +1,5 @@
+.env
+node_modules/
+pdfs/
+uploads/
+.semantic-index.json*

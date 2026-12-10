@@ -1,0 +1,111 @@
+# ENROLLMENT GUIDE
+
+## Quick Reference
+
+### New User Enrollment Process
+1. Create account in Admin Portal
+2. Send welcome email to user
+3. User sets password on first login
+4. Configure permissions
+5. User is ready to access
+
+### Account Creation Steps
+
+#### Step 1: Access Admin Portal
+- Navigate to: admin.company.com
+- Login with admin credentials
+- Select "User Management"
+
+#### Step 2: Create New User
+- Click "Add New User"
+- Enter:
+  - First Name
+  - Last Name
+  - Email Address
+  - Department
+  - Role (if applicable)
+- Click "Create Account"
+
+#### Step 3: Initial Password
+- System generates temporary password
+- Send to user via secure email
+- User changes on first login (required)
+
+#### Step 4: Configure Permissions
+- Assign user to department
+- Set access level
+- Approve enrollment
+- User gets email confirmation
+
+### Common Enrollment Issues
+
+#### Issue: User Doesn't Receive Welcome Email
+- Check spam/junk folder
+- Verify email address in system
+- Resend from "User Management"
+- Contact Support if still missing
+
+#### Issue: User Can't Login After Enrollment
+- Verify account status is "Active"
+- Check if temporary password expired (24 hrs)
+- Reset password from Admin Portal
+- Ensure user has correct username
+
+#### Issue: Wrong Permissions Assigned
+- Navigate to User Details
+- Edit permission settings
+- Select correct department/role
+- Save and user gets instant access
+
+### Best Practices
+
+- Always verify email before enrollment
+- Don't share temporary passwords via chat
+- Test account with limited permissions first
+- Document any custom role assignments
+- Review user list quarterly
+
+### Documentation Links
+- Full Admin Guide: internal.company.com/admin-guide
+- Permission Matrix: internal.company.com/permissions
+- Support Portal: support.company.com
+
+---
+
+## Bulk Enrollment
+
+### Enrolling Multiple Users
+
+#### CSV Import Method
+1. Prepare CSV file with columns:
+   - first_name
+   - last_name
+   - email
+   - department
+   - role
+
+2. Admin Portal → Bulk Import
+3. Upload CSV file
+4. Review entries
+5. Click "Process Batch"
+6. Users receive enrollment emails
+
+#### Bulk Permission Assignment
+- Select multiple users
+- Click "Assign Permissions"
+- Choose department/role
+- Click "Apply to All Selected"
+- Confirm in notification email
+
+#### Recommended Batch Size
+- Maximum 100 users per import
+- Process one batch at a time
+- Wait for confirmation before next batch
+
+---
+
+## Support Contacts
+
+- Enrollment Support: enrollment@company.com
+- Technical Issues: support@company.com
+- Escalation: manager@company.com
